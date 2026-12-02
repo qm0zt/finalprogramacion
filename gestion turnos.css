@@ -1,0 +1,166 @@
+/* ========================================== */
+/* CONFIGURACION GENERAL                      */
+/* ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7eefb;
+    color: #4b255a;
+    line-height: 1.6;
+}
+
+/* ========================================== */
+/* ENCABEZADO                                 */
+/* ========================================== */
+
+header {
+    background-color: #5d1066;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(93, 16, 102, 0.2);
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+/* ========================================== */
+/* CONTENIDO PRINCIPAL                        */
+/* ========================================== */
+
+main {
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(93, 16, 102, 0.08);
+    border: 1px solid #ebd8f2;
+}
+
+section h2 {
+    color: #5d1066;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* ========================================== */
+/* FORMULARIOS                                */
+/* ========================================== */
+
+.form-label, 
+label {
+    font-weight: bold;
+    color: #5d1066;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border: 1px solid #cbdde7;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #5d1066;
+    box-shadow: 0 0 0 3px rgba(93, 16, 102, 0.12);
+}
+
+/* ========================================== */
+/* BOTONES GENERALES                          */
+/* ========================================== */
+
+.btn-primary {
+    background-color: #5d1066 !important;
+    border-color: #5d1066 !important;
+}
+
+.btn-primary:hover {
+    background-color: #6f1870 !important;
+    border-color: #6f1870 !important;
+}
+
+.btn-secondary {
+    background-color: #7b6885 !important;
+    border-color: #7b6885 !important;
+}
+
+.btn-secondary:hover {
+    background-color: #655370 !important;
+}
+
+/* Botón de Cerrar Sesión en el Header */
+#btnCerrarSesion {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transition: all 0.2s;
+}
+
+#btnCerrarSesion:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: white;
+}
+
+/* ========================================== */
+/* TABLA DE TURNOS                            */
+/* ========================================== */
+
+.table {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #4b255a;
+}
+
+.table-dark {
+    background-color: #5d1066 !important;
+    border-color: #5d1066 !important;
+}
+
+.table-dark th {
+    background-color: #5d1066 !important;
+    color: white !important;
+}
+
+.table tbody tr:hover {
+    background-color: #faf5fc;
+}
+
+/* ========================================== */
+/* PIE DE PÁGINA                              */
+/* ========================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #7b6885;
+    background-color: white;
+    border-top: 1px solid #ebd8f2;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ========================================== */
+/* ELEMENTOS OCULTOS                          */
+/* ========================================== */
+
+[hidden] {
+    display: none !important;
+}

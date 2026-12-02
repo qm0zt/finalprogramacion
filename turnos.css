@@ -1,0 +1,256 @@
+/* ========================================== */
+/* CONFIGURACION GENERAL                      */
+/* ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F5;
+    color: #4b255a;
+    line-height: 1.6;
+}
+
+/* ========================================== */
+/* ENCABEZADO                                 */
+/* ========================================== */
+
+header {
+    background-color: #5d1066;
+    color: white;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 12px rgba(93, 16, 102, 0.2);
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+header a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+}
+
+/* ========================================== */
+/* CONTENIDO PRINCIPAL                        */
+/* ========================================== */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(81, 18, 95, 0.08);
+    border: 1px solid #ebd8f2;
+}
+
+section h2 {
+    color: #51125f;
+    font-size: 22px;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f2e6f7;
+}
+
+/* ========================================== */
+/* FORMULARIOS                                */
+/* ========================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #51125f;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #cbdde7;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background-color: #fff;
+    transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #661a69;
+    box-shadow: 0 0 0 3px rgba(102, 26, 105, 0.12);
+}
+
+/* ========================================== */
+/* BOTONES                                    */
+/* ========================================== */
+
+button[type="submit"],
+button[type="button"] {
+    background-color: #51125f;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button[type="submit"]:hover,
+button[type="button"]:hover {
+    background-color: #661a69;
+}
+
+button[type="submit"]:active,
+button[type="button"]:active {
+    transform: scale(0.98);
+}
+
+/* Botón secundario de cancelar / volver dentro de secciones */
+#btnVolver {
+    background-color: #6c757d;
+}
+
+#btnVolver:hover {
+    background-color: #5a6268;
+}
+
+/* ========================================== */
+/* SECCIÓN DE RESUMEN Y TURNOS DEL PACIENTE   */
+/* ========================================== */
+
+#resumenTurno {
+    background-color: #f8f1fb;
+    border-left: 4px solid #51125f;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 0 8px 8px 0;
+    font-size: 15px;
+    color: #4b255a;
+}
+
+#listaTurnosPaciente div {
+    background-color: #faf5fc;
+    border: 1px solid #e7d1ef;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#listaTurnosPaciente p {
+    margin: 0;
+    font-size: 14px;
+    color: #4b255a;
+}
+
+#listaTurnosPaciente button {
+    margin-top: 0;
+    background-color: #d9534f;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+#listaTurnosPaciente button:hover {
+    background-color: #c9302c;
+}
+
+/* ========================================== */
+/* MENSAJES Y ESTADOS                         */
+/* ========================================== */
+
+#mensajePaciente,
+#mensajeTurno {
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #661a69;
+}
+
+/* ========================================== */
+/* ELEMENTOS OCULTOS                          */
+/* ========================================== */
+
+[hidden] {
+    display: none !important;
+}
+
+/* ========================================== */
+/* PIE DE PÁGINA                              */
+/* ========================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #7b6885;
+    background-color: #ffffff;
+    border-top: 1px solid #ebd8f2;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ========================================== */
+/* DISEÑO RESPONSIVE                          */
+/* ========================================== */
+
+@media (max-width: 600px) {
+    main {
+        padding: 0 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    #listaTurnosPaciente div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

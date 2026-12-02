@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Turnos - Hospital Health Center</title>
+    <link rel="stylesheet" href="turnos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Solicitud de Turnos</h1>
+        <a href="index.html">Volver al inicio</a>
+    </header>
+
+    <main>
+
+        <!-- IDENTIFICACION DEL PACIENTE -->
+        <section>
+            <h2>Identificación del Paciente</h2>
+
+            <form id="formPaciente">
+                <label for="dni">DNI:</label>
+                <input type="number" id="dni" required>
+                <button type="submit">Buscar Paciente</button>
+            </form>
+
+            <p id="mensajePaciente"></p>
+        </section>
+
+
+        <!-- REGISTRO DE PACIENTE NUEVO -->
+        <section id="registroPaciente" hidden>
+            <h2>Registrar Nuevo Paciente</h2>
+
+            <form id="formRegistroPaciente">
+                <input type="hidden" id="dniRegistro">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono">
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo">
+
+                <button type="submit">Registrar Paciente</button>
+            </form>
+        </section>
+
+
+        <!-- SOLICITUD DE TURNO -->
+        <section id="solicitudTurno" hidden>
+            <h2>Solicitar Nuevo Turno</h2>
+
+            <form id="formTurno">
+                <label for="tipoAtencion">Tipo de Atención:</label>
+                <select id="tipoAtencion" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="Consulta">Consulta clínica o especialista</option>
+                    <option value="Resultados">Entrega de resultados</option>
+                    <option value="Estudio">Realización de estudio</option>
+                </select>
+
+                <label for="especialidad">Especialidad o Servicio:</label>
+                <select id="especialidad" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="Cardiología">Cardiología</option>
+                    <option value="Pediatría">Pediatría</option>
+                    <option value="Traumatología">Traumatología</option>
+                    <option value="Generalista">Generalista</option>
+                    <option value="Odontología">Odontología</option>
+                </select>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" required>
+
+                <label for="hora">Horario:</label>
+                <select id="hora" required>
+                    <option value="">Seleccione un horario</option>
+                    <option value="08:00">08:00</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="12:00">12:00</option>
+                </select>
+
+                <button type="submit">Continuar</button>
+            </form>
+        </section>
+
+
+        <!-- CONFIRMACION DEL TURNO -->
+        <section id="confirmacionTurno" hidden>
+            <h2>Confirmar Turno</h2>
+
+            <div id="resumenTurno"></div>
+
+            <button type="button" id="btnConfirmar">Confirmar Reserva</button>
+            <button type="button" id="btnVolver">Volver</button>
+
+            <p id="mensajeTurno"></p>
+        </section>
+
+
+        <!-- CANCELACION DE TURNOS -->
+        <section>
+            <h2>Cancelar un Turno</h2>
+
+            <form id="formCancelar">
+                <label for="dniCancelar">DNI del paciente:</label>
+                <input type="number" id="dniCancelar" required>
+                <button type="submit">Consultar Turnos</button>
+            </form>
+
+            <div id="listaTurnosPaciente"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Hospital Health Center - Sistema de Gestión Hospitalaria</p>
+    </footer>
+
+    <script src="SistemaTurnos.js" defer></script>
+    <script src="turnos.js" defer></script>
+</body>
+</html>

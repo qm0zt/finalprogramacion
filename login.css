@@ -1,0 +1,178 @@
+/* ========================================== */
+/* CONFIGURACION GENERAL                      */
+/* ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f7eefb, #ece2f5);
+    min-height: 100vh;
+    color: #4b255a;
+}
+
+.contenedor {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.tarjeta-login {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(93, 16, 102, 0.15);
+    border: 1px solid #ebd8f2;
+}
+
+/* ========================================== */
+/* ENCABEZADO DE LA TARJETA                   */
+/* ========================================== */
+
+.encabezado {
+    background: #5d1066;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: white;
+    color: #5d1066;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0 auto 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.encabezado h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.encabezado p {
+    font-size: 14px;
+    color: #f0d6f5;
+}
+
+/* ========================================== */
+/* FORMULARIO                                 */
+/* ========================================== */
+
+.formulario {
+    padding: 30px;
+}
+
+.formulario h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #5d1066;
+}
+
+.descripcion {
+    color: #7b6885;
+    font-size: 14px;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #5d1066;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbdde7;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+form input:focus {
+    border-color: #5d1066;
+    box-shadow: 0 0 0 3px rgba(93, 16, 102, 0.12);
+}
+
+/* ========================================== */
+/* BOTONES Y MENSAJES                         */
+/* ========================================== */
+
+.boton-ingresar {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #5d1066;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.boton-ingresar:hover {
+    background: #6f1870;
+}
+
+#mensaje {
+    font-size: 14px;
+    font-weight: bold;
+    color: #d9534f;
+    margin-bottom: 12px;
+}
+
+.boton-volver {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    border: 1px solid #dcd2e3;
+    border-radius: 8px;
+    color: #5d1066;
+    background-color: #faf5fc;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.boton-volver:hover {
+    background-color: #f2e6f7;
+    color: #4b255a;
+}
+
+.aviso {
+    text-align: center;
+    color: #9b88a4;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+    .formulario {
+        padding: 24px 20px;
+    }
+
+    .encabezado h1 {
+        font-size: 22px;
+    }
+}

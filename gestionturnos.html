@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Turnos - Hospital Health Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="gestion turnos.css">
+</head>
+
+<body>
+
+    <header class="bg-primary text-white p-3 mb-4">
+        <div class="container d-flex justify-content-between align-items-center">
+            <h1 class="h3 mb-0">Gestión Administrativa de Turnos</h1>
+            <button type="button" id="btnCerrarSesion" class="btn btn-outline-light">
+                Cerrar Sesión
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- PANEL PRINCIPAL -->
+        <section class="mb-5">
+            <h2 class="mb-3">Turnos Registrados</h2>
+
+            <div class="mb-3">
+                <button type="button" id="btnNuevoTurno" class="btn btn-primary">
+                    Registrar Nuevo Turno
+                </button>
+            </div>
+
+            <div class="row g-3 align-items-center mb-4">
+                <div class="col-auto">
+                    <label for="buscarDNI" class="col-form-label">Buscar por DNI:</label>
+                </div>
+                <div class="col-auto">
+                    <input type="number" id="buscarDNI" class="form-control">
+                </div>
+                <div class="col-auto">
+                    <button type="button" id="btnBuscar" class="btn btn-secondary">Buscar</button>
+                    <button type="button" id="btnMostrarTodos" class="btn btn-outline-secondary">Mostrar Todos</button>
+                </div>
+            </div>
+
+            <!-- TABLA DE TURNOS -->
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>DNI</th>
+                            <th>Paciente</th>
+                            <th>Tipo de Atención</th>
+                            <th>Especialidad</th>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTurnos">
+                        <!-- JavaScript cargará los registros -->
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="mensajeGestion" class="text-danger mt-2"></p>
+        </section>
+
+
+        <!-- FORMULARIO DE REGISTRO / MODIFICACION -->
+        <section id="formularioGestion" class="card p-4 shadow-sm mb-5" hidden>
+            <h2 id="tituloFormulario" class="h4 mb-4">Registrar Nuevo Turno</h2>
+
+            <form id="formGestionTurno">
+                <input type="hidden" id="idTurno">
+
+                <div class="mb-3">
+                    <label for="dniGestion" class="form-label">DNI del Paciente:</label>
+                    <input type="number" id="dniGestion" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="tipoGestion" class="form-label">Tipo de Atención:</label>
+                    <select id="tipoGestion" class="form-select" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="Consulta">Consulta clínica o especialista</option>
+                        <option value="Resultados">Entrega de resultados</option>
+                        <option value="Estudio">Realización de estudio</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="especialidadGestion" class="form-label">Especialidad o Servicio:</label>
+                    <select id="especialidadGestion" class="form-select" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="Cardiología">Cardiología</option>
+                        <option value="Pediatría">Pediatría</option>
+                        <option value="Traumatología">Traumatología</option>
+                        <option value="Generalista">Generalista</option>
+                        <option value="Odontología">Odontología</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="fechaGestion" class="form-label">Fecha:</label>
+                    <input type="date" id="fechaGestion" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="horaGestion" class="form-label">Hora:</label>
+                    <select id="horaGestion" class="form-select" required>
+                        <option value="">Seleccione un horario</option>
+                        <option value="08:00">08:00</option>
+                        <option value="09:00">09:00</option>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="12:00">12:00</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="btnGuardarGestion" class="btn btn-success me-2">
+                    Guardar Turno
+                </button>
+                <button type="button" id="btnCancelarFormulario" class="btn btn-secondary">
+                    Cancelar
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-light text-center p-3 mt-4 border-top">
+        <p class="mb-0">Hospital Health Center — Sistema de Gestión Hospitalaria</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="SistemaTurnos.js" defer></script>
+    <script src="gestionTurnos.js" defer></script>
+</body>
+</html>
